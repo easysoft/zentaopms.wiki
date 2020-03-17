@@ -1,4 +1,4 @@
-**Index**
+**<a id="jump">Index</a>**
 
 * <a href="#1">Manage Projects and Tasks</a>
 * <a href="#2">Bug Tracking</a>
@@ -58,6 +58,8 @@ If all the tasks are created in ZenTao, every one of your team will be on the sa
 
 9. When the task is completed, it will be automatically assigned to the one who created it. Then the assignee can verify whether the task is completed or not. If completed, the assignee will close the task. The task is finally done.
 
+[Back to **Index**](#jump)
+
 ### <a name="2">Bug Tracking</a>
 
 Test in ZenTao can also be used separately. This feature is for QA teams. The basic process of bug tracking in ZenTao goes as follows,
@@ -95,6 +97,8 @@ Developers can click the Resolve button in Actions to change the status of the b
 After the bug is resolved, it will be assigned to the one who reported it. Then testers will test whether the bug is actually fixed. If accepted, close the bug. You can click the Close button in Actions, or click the bug and close it.
 
 ![](https://www.zentao.pm/file.php?f=202003/f_ab4ebb021786259b144d5a078f23b5a7&t=png&o=&s=&v=1584349793)
+
+[Back to **Index**](#jump)
 
 ### <a name="3">Manage Products</a>
 
@@ -141,6 +145,7 @@ On the review page, you can choose review results which can be Pass, Revert, Cla
 
 ![](https://www.zentao.pm/file.php?f=201809/f_f2b9718cd0260e26b5452f43a3e7d254&t=png&o=&s=&v=1537947885)
 
+[Back to **Index**](#jump)
 
 ### <a name="4">Manage Todos</a>
 
@@ -167,6 +172,7 @@ ZenTao has a variety of labels as filters to search the Todo you want.
 
 Actually, you can learn from the concept of project management using ZenTao to manage your personal work. You can manage your private projects, such as buying a house, preparing for postgraduate exams, in ZenTao and track it.
 
+[Back to **Index**](#jump)
 
 ***
 
