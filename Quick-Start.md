@@ -1,13 +1,16 @@
-You might be surprised at the various features in ZenTao, so you would think ZenTao is very complicated. Actually, ZenTao is professional collaborative management software, so it is integrated task management in ZenTao instead of simple task management. Project management is complicated by itself, so the features in ZenTao are must-have ones, which doesn’t mean that you have to go exactly the same as the workflow in ZenTao. You can customize the workflow according to your actual situations. 
-
 **Index**
 
-* Manage Projects and Tasks
-* Bug Tracking
-* Manage Products
-* Manage Todos
+* <a href="#1">Manage Projects and Tasks</a>
+* <a href="#2">Bug Tracking</a>
+* <a href="#3">Manage Products</a>
+* <a href="#4">Manage Todos</a>
 
-### Manage Projects and Tasks
+***
+
+You might be surprised at the various features in ZenTao, so you would think ZenTao is very complicated. Actually, ZenTao is professional collaborative management software, so it is integrated task management in ZenTao instead of simple task management. Project management is complicated by itself, so the features in ZenTao are must-have ones, which doesn’t mean that you have to go exactly the same as the workflow in ZenTao. You can customize the workflow according to your actual situations. 
+
+### <a name="1">Manage Projects and Tasks</a>
+
 1. Click Project -> Create Project.
 
 ![Create a project](https://www.zentao.pm/file.php?f=202003/f_578a7af48157355869a3d586583530fb&t=png&o=&s=&v=1584330014)
@@ -55,7 +58,7 @@ If all the tasks are created in ZenTao, every one of your team will be on the sa
 
 9. When the task is completed, it will be automatically assigned to the one who created it. Then the assignee can verify whether the task is completed or not. If completed, the assignee will close the task. The task is finally done.
 
-### Bug Tracking
+### <a name="2">Bug Tracking</a>
 
 Test in ZenTao can also be used separately. This feature is for QA teams. The basic process of bug tracking in ZenTao goes as follows,
 
@@ -93,7 +96,7 @@ After the bug is resolved, it will be assigned to the one who reported it. Then 
 
 ![](https://www.zentao.pm/file.php?f=202003/f_ab4ebb021786259b144d5a078f23b5a7&t=png&o=&s=&v=1584349793)
 
-### Manage Products
+### <a name="3">Manage Products</a>
 
 In ZenTao, story management is provided, including creating stories, changing stories and evaluating stories. Now let’s see how to manage stories.
 
@@ -139,7 +142,7 @@ On the review page, you can choose review results which can be Pass, Revert, Cla
 ![](https://www.zentao.pm/file.php?f=201809/f_f2b9718cd0260e26b5452f43a3e7d254&t=png&o=&s=&v=1537947885)
 
 
-### Manage Todos
+### <a name="4">Manage Todos</a>
 
 ZenTao is designed to be a collaborative tool for Agile teams, but it is also useful to manage individual tasks. Back in 2009, ZenTao was used to manage projects for developing ZenTao itself. At that time, the DEV team has only one developer who was also the product owner. When talked about that situation with his friends later, he said that ZenTao was a project management tool for just one person.
 
