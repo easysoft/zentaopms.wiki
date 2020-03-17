@@ -1,6 +1,6 @@
 ZenTao has a source code package, and a one-click installation package for both Windows and Linux. You can find the installation using source code below. For more, you can visit [Choose the Right Installation](https://www.zentao.pm/book/zentaomanual/zentao-installation-11.html).
 
-**Index**
+**<a id="jump">Index</a>**
 
 * <a href="#1">Installation</a>
 * <a href="#2">Update</a>
@@ -48,6 +48,8 @@ There are many installation guides for PHP and MySQL, but you should pay attenti
 
 ![ZenTao is installed](https://www.zentao.pm/file.php?f=202003/f_d2729a1cf14724c0b22fe36d98f67720&t=png&o=&s=&v=1584428237)
 
+[Back to **Index**](#jump)
+
 ***
 
 ### <a name="2">Update</a>
@@ -74,3 +76,5 @@ If you cannot access ZenTao after the update, follow steps below to solve the pr
 * Back up the original directories of ZenTao;
 * Download the latest package and rename it as zentao;
 * Copy config/my.php, www/data/upload/1, www/.ztaccess, and  www/.htaccess  in the original directory to the directory of the source package just downloaded. 
+
+[Back to **Index**](#jump)
