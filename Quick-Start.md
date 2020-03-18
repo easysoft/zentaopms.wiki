@@ -149,7 +149,7 @@ On the review page, you can choose review results which can be Pass, Revert, Cla
 
 ### <a name="4">Manage Todos</a>
 
-ZenTao is designed to be a collaborative tool for Agile teams, but it is also useful to manage individual tasks. Back in 2009, ZenTao was used to manage projects for developing ZenTao itself. At that time, the DEV team has only one developer who was also the product owner. When talked about that situation with his friends later, he said that ZenTao was a project management tool for just one person.
+ZenTao is designed to be a collaborative software for Agile teams, but it is also useful to manage individual tasks. Back in 2009, ZenTao was used to manage projects for developing ZenTao itself. At that time, the DEV team has only one developer who was also the product owner. When talked about that situation with his friends later, he said that ZenTao was a project management tool for just one person.
 
 1. Create a todo
 
