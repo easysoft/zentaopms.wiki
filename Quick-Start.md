@@ -176,6 +176,6 @@ Actually, you can learn from the concept of project management using ZenTao to m
 
 ***
 
-This is a brief introduction of four features in ZenTao, namely Product Management, Project Management, Bug Tracking, and Todo Management. If you want to know more about it, check ZenTao Simple Application and Advanced Application.
+This is a brief introduction of four features in ZenTao, namely Product Management, Project Management, Bug Tracking, and Todo Management. If you want to know more about it, check [ZenTao Simple Application](https://www.zentao.pm/book/zentaomanual/free-open-source-project-management-software-workflow-30.html) and [Advanced Application](https://www.zentao.pm/book/zentaomanual/free-open-source-project-management-software-workflow-46.html).
 
 
